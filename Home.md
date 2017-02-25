@@ -113,3 +113,5 @@ Error: Cannot find module 'del'
 hide@hidelico-PC MINGW64 ~/github/angular2-grid (maekawa_2)
 
 ```
+
+これは、このブランチに移動した後、npm install してから、gulp build すればいけました。
