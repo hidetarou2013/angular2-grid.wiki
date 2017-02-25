@@ -22,6 +22,7 @@ npm ERR!     C:\Users\hide\github\angular2-grid\npm-debug.log
 ```
 
 このデモをやるには、必要ないインストールでした。
+というのも、このForkしたリポジトリは「angular2-grid」本体です。
 
 ## typing
 
