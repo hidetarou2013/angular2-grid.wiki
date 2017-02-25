@@ -20,3 +20,14 @@ npm ERR! Please include the following file with any support request:
 npm ERR!     C:\Users\hide\github\angular2-grid\npm-debug.log
 
 ```
+
+このデモをやるには、必要ないインストールでした。
+
+## typing
+
+```
+ npm install -g typings 
+```
+
+http://qiita.com/literalice/items/d83249a5646abcb0bec6
+
