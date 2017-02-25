@@ -31,3 +31,11 @@ npm ERR!     C:\Users\hide\github\angular2-grid\npm-debug.log
 
 http://qiita.com/literalice/items/d83249a5646abcb0bec6
 
+```
+hide@hidelico-PC MINGW64 ~/github/angular2-grid (maekawa)
+$ typings install
+typings WARN enoent Path "C:\Users\hide\github\angular2-grid\typings.json" is missing
+
+`-- (No dependencies)
+
+```
