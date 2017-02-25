@@ -39,3 +39,9 @@ typings WARN enoent Path "C:\Users\hide\github\angular2-grid\typings.json" is mi
 `-- (No dependencies)
 
 ```
+
+## gulp
+
+```
+npm install -g gulp
+```
