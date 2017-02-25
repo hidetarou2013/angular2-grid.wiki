@@ -116,3 +116,13 @@ hide@hidelico-PC MINGW64 ~/github/angular2-grid (maekawa_2)
 ```
 
 これは、このブランチに移動した後、npm install してから、gulp build すればいけました。
+
+## Demo App
+
+```
+cd demo
+npm install
+npm start
+```
+
+http://localhost:3000/
